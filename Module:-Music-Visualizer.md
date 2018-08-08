@@ -1,0 +1,2 @@
+# Music Visualizer
+This module is more of a gimmick rather than something useful, so it is disabled by default. The module adds a gradient color to the top of the HUD depending on the type and pitch of noteblock sounds.
