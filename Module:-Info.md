@@ -1,5 +1,5 @@
 # Info
-This module adds useful information to the top-right of the HUD
+This module adds useful information to the top-right of the HUD.
 
 1. The X, Y, and Z of the player
 2. The direction the player is facing
