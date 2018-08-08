@@ -1,0 +1,2 @@
+# Better World Selection
+This module changes the HUB's world selection screen. The screen is replaced by a list of buttons that list the world, how many players, and the lag. The module also uses Wynnforge's local friends list to display what friends are in what servers. The button will also say if you were just in that world to avoid joining restarting worlds.
