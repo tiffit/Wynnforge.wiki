@@ -1,2 +1,2 @@
 # Discord
-This module simply adds discord rich presence integration. It will say what server you are in. If you are in the world and in a territory, the territory will also be displayed.
+This module simply adds discord rich presence integration. It will say what server you are in. If you are in the world and in a territory, the territory will also be displayed. The username and level (if in a world) will be displayed on the image hover.
