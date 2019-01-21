@@ -1,0 +1,1 @@
+This module changes the stats screen. Everything is displayed in a much more easy-to-see way. Holding shift while opening up the stats screen will open up the regular window.
