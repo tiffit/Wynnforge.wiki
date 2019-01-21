@@ -1,0 +1,1 @@
+This module adds JEI integration. With JEI installed, all default items will be removed and instead will be replaced with ingredients. As you find more ingredients, the list will expand.
