@@ -1,0 +1,1 @@
+This module will assist in telling you what possible items an unidentified item can be. Hovering over an unidentified item and then holding ctrl will list the names of what that item can be and the combat level requirement for that item.
